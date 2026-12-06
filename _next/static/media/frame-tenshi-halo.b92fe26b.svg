@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 460" width="440" height="920" fill="none">
+  <!-- Ethereal Angel Halo & Sky Wing Flat-Print Frame (天使界隈 / しおん) -->
+  <rect x="16" y="102" width="188" height="328" rx="94" stroke="#FFFFFF" stroke-width="5.5" opacity="0.95"/>
+  <rect x="16" y="102" width="188" height="328" rx="94" stroke="#85C7EE" stroke-width="1.8"/>
+  <rect x="24" y="110" width="172" height="312" rx="86" stroke="#B7E2FA" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <!-- Floating Halo at Top -->
+  <ellipse cx="110" cy="96" rx="34" ry="8" fill="#EAF7FF" stroke="#75BEEA" stroke-width="2"/>
+  <ellipse cx="110" cy="96" rx="22" ry="4" stroke="#FFFFFF" stroke-width="1.6"/>
+  <!-- 4-Point Angel Starlight Accents -->
+  <g fill="#FFFFFF" stroke="#75BEEA" stroke-width="1.3">
+    <path d="M180 76 L183 84 L191 87 L183 90 L180 98 L177 90 L169 87 L177 84 Z"/>
+    <path d="M36 410 L38.5 416 L44.5 418.5 L38.5 421 L36 427 L33.5 421 L27.5 418.5 L33.5 416 Z"/>
+    <path d="M184 406 L186 411 L191 413 L186 415 L184 420 L182 415 L177 413 L182 411 Z"/>
+  </g>
+  <!-- Airy Cloud Scallops at Base -->
+  <path d="M74 432 C74 424 84 420 92 424 C98 416 122 416 128 424 C136 420 146 424 146 432 C146 439 138 442 130 442 L90 442 C82 442 74 439 74 432 Z" fill="#FFFFFF" stroke="#85C7EE" stroke-width="1.8"/>
+</svg>

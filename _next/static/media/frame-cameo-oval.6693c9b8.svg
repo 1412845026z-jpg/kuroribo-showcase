@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 460" width="440" height="920" fill="none">
+  <!-- Sweet Pearl Cameo Oval Flat-Print Frame (量産型 / りりか) -->
+  <ellipse cx="110" cy="252" rx="90" ry="156" stroke="#FFFFFF" stroke-width="6.5"/>
+  <ellipse cx="110" cy="252" rx="90" ry="156" stroke="#FFA3C4" stroke-width="2.4"/>
+  <ellipse cx="110" cy="252" rx="82" ry="148" stroke="#E04882" stroke-width="1.4" stroke-dasharray="2 6" stroke-linecap="round" opacity="0.8"/>
+  <g fill="#FFF7FA" stroke="#E88EB0" stroke-width="1.4">
+    <circle cx="110" cy="94" r="5"/><circle cx="72" cy="106" r="4"/><circle cx="148" cy="106" r="4"/>
+    <circle cx="44" cy="136" r="3.6"/><circle cx="176" cy="136" r="3.6"/>
+    <circle cx="26" cy="186" r="3.6"/><circle cx="194" cy="186" r="3.6"/>
+    <circle cx="20" cy="252" r="4.2"/><circle cx="200" cy="252" r="4.2"/>
+    <circle cx="26" cy="318" r="3.6"/><circle cx="194" cy="318" r="3.6"/>
+    <circle cx="44" cy="368" r="3.6"/><circle cx="176" cy="368" r="3.6"/>
+    <circle cx="72" cy="398" r="4"/><circle cx="148" cy="398" r="4"/>
+    <circle cx="110" cy="410" r="5"/>
+  </g>
+  <path d="M52 414 Q110 426 168 414 L162 438 Q110 448 58 438 Z" fill="#FFF7FA" stroke="#E04882" stroke-width="2"/>
+  <path d="M104 426 C104 422 110 421 110 425 C110 421 116 422 116 426 C116 430 110 434 110 434 C110 434 104 430 104 426 Z" fill="#FF85B3"/>
+  <circle cx="84" cy="428" r="2.2" fill="#FFB3CE"/><circle cx="136" cy="428" r="2.2" fill="#FFB3CE"/>
+</svg>

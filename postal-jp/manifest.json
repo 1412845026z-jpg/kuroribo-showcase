@@ -1,0 +1,10 @@
+{
+  "source": "https://www.post.japanpost.jp/service/search/zipcode/download/utf/zip/utf_ken_all.zip",
+  "importedAt": "2026-11-14T02:58:37.269292+00:00",
+  "sha256": "db92fcf624bb7280e6f51900aebe03adeafbd168796e59412dbc22a80abb85b9",
+  "sourceRows": 124527,
+  "postalCodes": 120721,
+  "shards": 100,
+  "terms": "https://www.post.japanpost.jp/service/search/zipcode/download/readme.html",
+  "notes": "Postal data may be redistributed per Japan Post. No business-specific postcodes. Two-digit shards, exact seven-digit lookup; range annotations retained as note."
+}

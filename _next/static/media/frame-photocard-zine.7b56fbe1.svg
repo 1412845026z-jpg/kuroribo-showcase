@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 460" width="440" height="920" fill="none">
+  <!-- Y2K Subcul Tilted Photocard / Zine Scrapbook Flat-Print Frame (サブカル / ねね) -->
+  <g transform="rotate(-2.4 110 250)">
+    <!-- Photocard Outer Border -->
+    <rect x="20" y="96" width="180" height="328" rx="8" stroke="#181120" stroke-width="4.5"/>
+    <rect x="20" y="96" width="180" height="328" rx="8" stroke="#FFFFFF" stroke-width="2.2"/>
+    <!-- Inner Photo Window Cutout Rule -->
+    <rect x="30" y="108" width="160" height="252" rx="4" stroke="#C8AFFF" stroke-width="2" stroke-dasharray="5 3"/>
+    <!-- Bottom Photocard Writing Strip -->
+    <rect x="22" y="366" width="176" height="56" rx="4" fill="#FAF7FF" stroke="#181120" stroke-width="2.4"/>
+    <line x1="36" y1="396" x2="146" y2="396" stroke="#C8AFFF" stroke-width="1.6" stroke-dasharray="3 3"/>
+    <!-- Graphic Pixel Stars on Writing Strip -->
+    <path d="M168 386 L171 392 L177 395 L171 398 L168 404 L165 398 L159 395 L165 392 Z" fill="#7E52D9"/>
+    <circle cx="152" cy="388" r="2.5" fill="#FFE600" stroke="#181120" stroke-width="1.2"/>
+    <circle cx="182" cy="404" r="2" fill="#FF85B3"/>
+  </g>
+  <!-- Top Washi Masking Tape Strip -->
+  <g transform="translate(114 92) rotate(5)">
+    <rect x="-42" y="-11" width="84" height="22" fill="#C8AFFF" opacity="0.92" stroke="#181120" stroke-width="2"/>
+    <path d="M-32 -11 L-20 11 M-14 -11 L-2 11 M4 -11 L16 11 M22 -11 L34 11" stroke="#FFFFFF" stroke-width="2.5" opacity="0.65"/>
+  </g>
+  <!-- Bottom Right Corner Tape -->
+  <g transform="translate(184 406) rotate(-28)">
+    <rect x="-24" y="-8" width="48" height="16" fill="#FFE600" opacity="0.92" stroke="#181120" stroke-width="1.8"/>
+  </g>
+</svg>
